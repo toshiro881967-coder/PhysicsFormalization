@@ -1,0 +1,44 @@
+# ==========================================
+# 1. ARTEFATTI DI BUILD LEAN 4 & LAKE
+# ==========================================
+# Ignora l'intera cartella .lake (contiene Mathlib pre-compilato, dipendenze e file oggetto)
+.lake/
+
+# File compilati intermedi e file di supporto LSP per Lean
+*.olean
+*.ilean
+*.c
+*.o
+*.ar
+
+# ==========================================
+# 2. FILE DI CONFIGURAZIONE TEMPORANEI E LOG
+# ==========================================
+.lake/build/
+.lake/packages/
+lake-manifest.json.bak
+
+# ==========================================
+# 3. EDITOR & AMBIENTI DI SVILUPPO (IDE)
+# ==========================================
+# VS Code
+.vscode/.react/
+.vscode/launch.json
+
+# JetBrains / CLion / PyCharm
+.idea/
+
+# Editor di testo di sistema / backup
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 4. AMBIENTI E CHACHE DI SISTEMA (OPZIONALE)
+# ==========================================
+# Nel caso tu usi script Python/Rust a corredo del progetto
+__pycache__/
+*.pyc
+target/

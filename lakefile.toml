@@ -1,0 +1,14 @@
+name = "PhysicsFormalization"
+version = "0.1.0"
+defaultTargets = ["Physics"]
+
+# Configura la libreria mappandola sulla cartella Physics/
+[[lean_lib]]
+name = "Physics"
+srcDir = "."
+
+# Unica dipendenza Mathlib condivisa per tutto il workspace
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "master"
