@@ -1,3 +1,6 @@
+import Physics.AnalyticalMechanics.Variation
+import Physics.AnalyticalMechanics.Action
+import Physics.AnalyticalMechanics.EulerLagrange
 import Physics.GeneralRelativity.PPN.Basic
 import Physics.GeneralRelativity.Dynamics.Orbital
 import Physics.GeneralRelativity.Experiments.SatorG
